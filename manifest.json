@@ -1,0 +1,61 @@
+{
+  "schema_version": "4.0",
+  "slug": "livecommerce-profit-estimator",
+  "name": "LiveCommerce Profit Estimator",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Live Commerce ROI Estimator",
+  "pitch_summary": "Instantly predict your live shopping revenue and ROI in 10 seconds, saving you hours of guesswork and boosting your profit margin by up to 30%.",
+  "price_display": "R$ 29,90/mês",
+  "actions": [
+    "calculate_live_roi",
+    "save_live_event",
+    "get_live_dashboard"
+  ],
+  "sample_payload": {
+    "follower_count": 12000,
+    "avg_engagement_rate": 4.5,
+    "avg_order_value": 120.0,
+    "expected_conversion_rate": 2.0,
+    "expected_viewers": 3000,
+    "live_duration_minutes": 60,
+    "is_promo_active": true
+  },
+  "scopes": [],
+  "payment_url": "https://buy.stripe.com/6oUeVfbsl2hQd4w7k79N52R",
+  "value_hook": "Get Your Live Shopping ROI in 10 Seconds—No Login Needed!",
+  "aha_metric_label": "Projected Live Revenue",
+  "free_tier_limit": "3 simulations per day",
+  "paywall_trigger": "After 3 simulations or 7 days of free trial",
+  "pricing_anchor_roi": "For R$ 29,90/month, you can save up to R$ 300/month by avoiding costly guesswork and maximizing live sales.",
+  "faq_items": [
+    {
+      "question": "How does the LiveCommerce Profit Estimator work?",
+      "answer": "Enter your follower count, engagement rate, average order value, and expected conversion rate. The tool instantly calculates projected revenue, cost, and ROI for your upcoming live shopping event."
+    },
+    {
+      "question": "Do I need a Meta account to use the app?",
+      "answer": "No. The estimator runs entirely in your browser and does not require any login or API key."
+    },
+    {
+      "question": "Can I track my past live events?",
+      "answer": "Yes. After upgrading to the paid plan, you can save each simulation, view a dashboard of past events, and receive weekly performance summaries."
+    }
+  ],
+  "seo_keywords": [
+    "Instagram live shopping ROI calculator",
+    "live commerce profit estimator",
+    "Meta live sales forecast",
+    "live video sales ROI",
+    "Instagram live shop revenue calculator",
+    "live commerce profit calculator"
+  ],
+  "whatsapp_share_text": "🚀 Testa agora o ROI da sua próxima Live Shopping no Instagram! Em 10 segundos, descubra quanto você pode faturar. Sem login, sem API. 👉 [link]",
+  "critic_score": 87,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
